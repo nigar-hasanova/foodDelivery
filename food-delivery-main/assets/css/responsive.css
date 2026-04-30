@@ -1,0 +1,584 @@
+@media only screen and (max-width:1400px) {
+    .container {
+        padding: 0 30px;
+    }
+
+    .ordering-area {
+        flex-direction: column-reverse;
+        padding-top: 65px;
+    }
+
+    .ordering-img-area img {
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    .footer-body {
+        flex-wrap: wrap;
+        gap: 30px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer-inbox {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer-inbox form input {
+        width: auto;
+        height: auto;
+        padding: 8px;
+    }
+
+    .footer-logo p {
+        text-align: center;
+    }
+
+    .footer-logo .app-store {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .footer-inbox form .footer-btn {
+        width: auto;
+        height: auto;
+        padding: 8px;
+    }
+
+    .ordering-img-area .oredring-img-blur {
+        display: none !important;
+    }
+
+    .ordering-img-area .ordering-img {
+        position: static;
+    }
+
+    .know-top .know-menu {
+        display: none;
+    }
+
+    .know-top {
+        justify-content: center;
+    }
+
+    .know-area {
+        padding: 50px 0;
+        background-color: transparent;
+    }
+
+    .know-body {
+        flex-direction: column;
+        background-color: transparent;
+        row-gap: 50px;
+        padding: 0;
+        margin-top: 50px;
+    }
+
+    .know-body-right .know-body-cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .know-body-cards .know-body-card {
+        max-width: 100%;
+    }
+
+    .know-body-right p {
+        max-width: 100%;
+    }
+
+    .mc-img img {
+        width: 100%;
+        height: auto;
+    }
+
+    .mc-donalds-img-area .rate-img {
+        display: none;
+    }
+
+    .mc-donalds-buttons {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .offers-body h3 {
+        font-size: 28px;
+    }
+
+    .menu-offers {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+@media only screen and (max-width:1300px) {
+    .burger-menu {
+        display: block;
+        cursor: pointer;
+    }
+
+    .navbar .menu {
+        display: none;
+    }
+
+    .opening-img-area {
+        width: 100%;
+        height: auto;
+    }
+
+    .opening-img-area .notifications img {
+        width: 100%;
+        height: auto;
+    }
+
+    .exclusive-top .exclusive-menu {
+        display: none;
+    }
+
+    .exclusive-top .mobile-menu-exclusive {
+        display: block;
+    }
+
+    .exclusive-card .sale-icon {
+        width: 100%;
+        height: auto;
+        position: static;
+    }
+
+    .exclusive-card-text h4 {
+        font-size: 20px;
+    }
+
+    .exclusive-card .exclusive-card-text {
+        top: 180px;
+    }
+
+    .popular {
+        background: rgba(217, 217, 217, 0.50);
+        padding: 40px 0;
+    }
+
+    .popular-top {
+        margin-bottom: 30px;
+    }
+
+    .popular-cards {
+        flex-wrap: wrap;
+        row-gap: 50px;
+        column-gap: 15px;
+        justify-content: center;
+    }
+
+    .restaurants-cards {
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .js-body {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+    }
+
+    .js-body hr {
+        width: 200px;
+        height: 1px;
+    }
+
+    .copyright-right {
+        display: none;
+    }
+
+    .copyright-body {
+        justify-content: center;
+    }
+
+
+
+    .bugers-cards {
+        grid-template-columns: repeat(2, auto);
+        grid-template-rows: repeat(3, auto);
+    }
+
+    .delivery-body {
+        flex-wrap: wrap;
+    }
+
+    .delivery-text-1,
+    .delivery-text-2,
+    .delivery-text-3 {
+        flex-basis: auto;
+    }
+}
+
+@media only screen and (max-width:1200px) {
+    .reviews-body-bottom {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .mc-donalds-body {
+        flex-direction: column-reverse;
+    }
+
+    .mc-donalds-body .mc-donalds-img-area {
+        display: none;
+    }
+
+    .mc-donalds-body .mobile-img-area {
+        display: block;
+    }
+
+    .mc-donalds-text-area {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .mc-donalds-text-area h1 {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .clock-position {
+        margin-bottom: 20px;
+    }
+
+    .delivery-text-3 {
+        padding-right: 60%;
+    }
+}
+
+@media only screen and (max-width:992px) {
+    header {
+        padding: 25px 0;
+    }
+
+    .navbar .menu,
+    .navbar .login-btn {
+        display: none;
+    }
+
+    .burger-menu {
+        display: block;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+    .navbar.active .menu {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 260px;
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        row-gap: 10px;
+        z-index: 100;
+    }
+
+    .navbar.active .menu li a {
+        display: block;
+        padding: 12px;
+        border-radius: 8px;
+    }
+
+    .navbar.active .login-btn {
+        display: none;
+    }
+
+    .Delivery {
+        margin-top: 40px;
+    }
+
+    .reviews-body .rate-img {
+        position: static;
+        transform: translateX(0);
+    }
+
+    .mc-donalds-btn {
+        height: auto;
+        font-size: 12px;
+    }
+
+    .reviews-body {
+        align-items: center;
+        justify-content: center;
+    }
+
+    .reviews-body-top {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .promo {
+        display: none;
+    }
+
+    .mobile-user {
+        display: block !important;
+        margin-bottom: 25px;
+        display: flex !important;
+    }
+
+    .opening-section {
+        display: none;
+    }
+
+    .mob-opening-area {
+        display: block;
+    }
+
+    .exclusive-top h4 {
+        font-size: 16px;
+    }
+
+    .exclusive-cards {
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .popular-top h3 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+
+    .restaurants-top h3 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .ordering-logo .mobile-logo-ordering {
+        display: block;
+    }
+
+    .ordering-logo .desktop-logo-ordering {
+        display: none;
+    }
+
+    .oredring-text-area .ordering-logo span {
+        font-size: 32px;
+    }
+
+    .oredring-text-area .presonalised-text {
+        background-color: transparent;
+        font-size: 24px;
+        flex-wrap: wrap;
+    }
+
+    .oredring-text-area .app-store {
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 10px;
+    }
+
+    .partner-cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .partner-card {
+        width: 100%;
+        height: auto;
+    }
+
+    .partner-card .partner-card-top {
+        width: 177px;
+        height: 19px;
+        margin-left: 50px;
+    }
+
+    .partner-card .partner-card-top p {
+        font-size: 13px;
+    }
+
+    .partner-card .partner-card-bottom {
+        margin-top: 50px;
+        margin-left: 50px;
+    }
+
+    .partner-card .partner-card-bottom p {
+        font-size: 14px;
+    }
+
+    .partner-card .partner-card-bottom h3 {
+        font-size: 16px;
+    }
+
+    .partner-card .partner-card-bottom .secondary-btn {
+        width: 119px;
+        height: 29px;
+        font-size: 11px;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 6px;
+        margin-top: 15px;
+    }
+
+    .know-top h3 {
+        text-align: center;
+    }
+
+    .js-text-body h4 {
+        text-align: center;
+    }
+
+    .js-text-body p {
+        text-align: center;
+    }
+
+    .copyright-left p {
+        text-align: center;
+    }
+
+    .location-body .location-card {
+        width: 100%;
+        height: auto;
+        padding: 30px;
+    }
+
+    .Burgers h3 {
+        text-align: center;
+    }
+
+    .bugers-cards {
+        display: flex !important;
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .location-body {
+        display: none;
+    }
+}
+
+@media only screen and (max-width:768px) {
+    .navbar .login-btn {
+        display: none;
+    }
+
+    .exclusive-top {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .location-body {
+        width: 100%;
+        height: auto;
+    }
+
+    .menu-offers {
+        display: none;
+    }
+
+    .mobile-menu-offers {
+        display: block;
+    }
+
+    .offers-menu {
+        margin: 60px 0 20px 0;
+        border: none;
+        background-color: transparent;
+        padding: 0;
+    }
+
+    .offers-body {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .offers-body h3 {
+        display: none;
+    }
+
+    .offers-body h4 {
+        display: block;
+    }
+
+    .reviews-body-top h3 {
+        text-align: center;
+    }
+
+    .delivery-text-2 {
+        padding-left: 20px;
+    }
+
+    .delivery-text-3 {
+        padding-left: 20px;
+    }
+
+    .delivery-text-1 {
+        padding-left: 20px;
+    }
+
+    .delivery-text-1,
+    .delivery-text-2,
+    .delivery-text-3 {
+        padding-top: 40px;
+    }
+
+    .location {
+        margin-top: 40px;
+    }
+
+    .reviews {
+        margin-top: 40px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+}
+
+@media only screen and (max-width:600px) {
+    .burger-card {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .mc-donalds-buttons {
+        margin-bottom: 20px;
+    }
+
+    .location-body .location-card {
+        flex-wrap: wrap;
+    }
+
+    .location-body {
+        padding: 0;
+        background: none;
+        box-shadow: none;
+    }
+
+    .menu-mob-offers-2 {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .delivery-text-3 {
+        padding-right: 15%;
+    }
+
+    .burger-card-img .burger-plus-icon {
+        right: 30px;
+    }
+}
